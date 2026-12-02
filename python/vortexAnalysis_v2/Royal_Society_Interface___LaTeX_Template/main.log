@@ -1,6 +1,7 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.6.1)  13 NOV 2026 14:08
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian) (preloaded format=pdflatex 2026.6.1)  26 NOV 2026 15:30
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
 **main.tex
 (./main.tex
@@ -1023,7 +1024,7 @@ Overfull \vbox (21.51176pt too high) has occurred while \output is active []
 
 
 [3 <./figures/haachama.pdf>]
-<figures/models.pdf, id=182, 346.89601pt x 195.129pt>
+<figures/models.pdf, id=183, 346.89601pt x 195.129pt>
 File: figures/models.pdf Graphic file (type pdf)
 <use figures/models.pdf>
 Package pdftex.def Info: figures/models.pdf  used on input line 80.
@@ -1059,7 +1060,7 @@ Overfull \vbox (21.4162pt too high) has occurred while \output is active []
 
 
 [4 <./figures/models.pdf>]
-<figures/classifier.pdf, id=280, 2055.68pt x 1541.76pt>
+<figures/classifier.pdf, id=281, 2055.68pt x 1541.76pt>
 File: figures/classifier.pdf Graphic file (type pdf)
 <use figures/classifier.pdf>
 Package pdftex.def Info: figures/classifier.pdf  used on input line 111.
@@ -1073,7 +1074,7 @@ Overfull \vbox (21.51176pt too high) has occurred while \output is active []
 
 
 [6 <./figures/classifier.pdf>]
-<figures/real_pressure_threshold_curves_95_v3.pdf, id=306, 468.6637pt x 344.939
+<figures/real_pressure_threshold_curves_95_v3.pdf, id=307, 468.6637pt x 344.939
 33pt>
 File: figures/real_pressure_threshold_curves_95_v3.pdf Graphic file (type pdf)
 <use figures/real_pressure_threshold_curves_95_v3.pdf>
@@ -1088,7 +1089,7 @@ Overfull \vbox (21.4162pt too high) has occurred while \output is active []
 
 
 [7]
-<figures/vortex_paired_video_differences_forest_boai_95_thr0.99.pdf, id=317, 78
+<figures/vortex_paired_video_differences_forest_boai_95_thr0.99.pdf, id=318, 78
 6.80835pt x 637.00006pt>
 File: figures/vortex_paired_video_differences_forest_boai_95_thr0.99.pdf Graphi
 c file (type pdf)
@@ -1174,11 +1175,11 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 Here is how much of TeX's memory you used:
  20932 strings out of 476182
  371520 string characters out of 5795596
- 1951975 words of memory out of 5000000
+ 1950975 words of memory out of 5000000
  42542 multiletter control sequences out of 15000+600000
  625880 words of font info for 161 fonts, out of 8000000 for 9000
  24 hyphenation exceptions out of 8191
- 90i,13n,95p,1885b,1461s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 90i,13n,95p,1886b,1461s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cmextra/cmex9.pfb>
 </usr/share/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi8.pfb></usr/s
 hare/texlive/texmf-dist/fonts/type1/public/amsfonts/cm/cmmi9.pfb></usr/share/te
@@ -1193,7 +1194,7 @@ sfonts/cm/cmsy9.pfb></usr/share/texlive/texmf-dist/fonts/type1/urw/courier/ucrr
 ve/texmf-dist/fonts/type1/urw/palatino/uplb8a.pfb></usr/share/texlive/texmf-dis
 t/fonts/type1/urw/palatino/uplr8a.pfb></usr/share/texlive/texmf-dist/fonts/type
 1/urw/palatino/uplri8a.pfb>
-Output written on main.pdf (14 pages, 8026138 bytes).
+Output written on main.pdf (14 pages, 8051331 bytes).
 PDF statistics:
  617 PDF objects out of 1000 (max. 8388607)
  433 compressed objects within 5 object streams

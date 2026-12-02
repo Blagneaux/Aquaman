@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Recurse \"python/vortexAnalysis_v2/Royal_Society_Interface___LaTeX_Template\" | ForEach-Object { $_.FullName.Replace\\(\\(Get-Location\\).Path + \"\\\\python\\\\vortexAnalysis_v2\\\\Royal_Society_Interface___LaTeX_Template\\\\\", \"\"\\) + \"  \" + $_.Length + \"  \" + $_.LastWriteTime })"
+    ]
+  }
+}
