@@ -1,6 +1,8 @@
 # Aquaman
 PhD Repository: Development of an Intelligent Experimental Setup for the Measurement and Manipulation of the Hydrodynamic State of a Basin with Submerged Bodies.
 
+Start with the [Aquaman research handover](HANDOVER.md) to find the code, data, and reproduction steps for each paper, conference contribution, and thesis workstream.
+
 The objective of this PhD project is to create a novel tool for biologists that helps them understand how the hydrodynamic signals produced by a swimming fish influence the behavior of other specimens. We leverage two key information sources: computational fluid dynamics (CFD) simulations and physical sensors. Each of these sources has its strengths and weaknesses. Simulations provide rapid and accessible data but with lower fidelity, while sensors offer high-fidelity data but are limited in coverage and can be costly. Our goal is to optimize our approach by integrating all available information using the NINOMAE (New Immersed Nature Observations by Mixing A.I. and Experiments) pipeline. To achieve this, we focus on three critical steps. First, employing artificial intelligence (A.I.), we automatically generate digital twin simulations from experiment videos using HAACHAMA (Hydrodynamic Analysis for Automatic Creation of High-fidelity Analogous Models with AI). Concurrently, we are developing sensitive sensors as part of Corentin Porcon's PhD project. Finally, we employ data fusion techniques through FAUNA (Fusion Algorithm for Underwater Nature Analysis) to integrate the outputs of these simulations and sensor data effectively.
 
 ## Sensor Dimensioning
